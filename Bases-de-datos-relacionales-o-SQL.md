@@ -195,8 +195,3 @@ WHERE atributo1 = (
 ![https://github.com/Kzarama/Bases-de-datos/blob/master/img/2.png](https://github.com/Kzarama/Bases-de-datos/blob/master/img/2.png)
 
 ![https://github.com/Kzarama/Bases-de-datos/blob/master/img/3.png](https://github.com/Kzarama/Bases-de-datos/blob/master/img/3.png)
-
-## Pasos para realizar un proyecto:
-
-1. Identificar las entidades
-2. Pensar en los atributos

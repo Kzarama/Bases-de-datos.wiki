@@ -192,9 +192,9 @@ WHERE atributo1 = (
 
 # Join (unir tablas)
 
-![Bases%20de%20datos%20relacionales%20o%20SQL/Untitled.png](Bases%20de%20datos%20relacionales%20o%20SQL/Untitled.png)
+![https://github.com/Kzarama/Bases-de-datos/blob/master/img/2.png](https://github.com/Kzarama/Bases-de-datos/blob/master/img/2.png)
 
-![Bases%20de%20datos%20relacionales%20o%20SQL/Untitled%201.png](Bases%20de%20datos%20relacionales%20o%20SQL/Untitled%201.png)
+![https://github.com/Kzarama/Bases-de-datos/blob/master/img/3.png](https://github.com/Kzarama/Bases-de-datos/blob/master/img/3.png)
 
 ## Pasos para realizar un proyecto:
 
